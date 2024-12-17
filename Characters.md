@@ -4,6 +4,7 @@ He is the husband of Mother (Woman)
 He is the one who took the decision to release her to the stream.
 
 We do not have a lot of information about him
+
 ---
 
 # Mother (Woman)
@@ -11,6 +12,7 @@ Mother, also called Woman in the game, is the mother of the main character, Aqua
 She is the wife of Father (Man)
 
 We do not have a lot of information about her
+
 ---
 
 # Aquarius (Girl)
@@ -22,4 +24,5 @@ She will be put on display for a while, attracting visitors from all around the 
 She will eventually fall in love with the Fisherman who captured her and be released.
 
 Once the curse reveals and the Flood begins, scientists will find out that sacrificing her is the only way to release Earth from the curse of Aquarius, and that it will restore normal conditions on the planet.
+
 ---
