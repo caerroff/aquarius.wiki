@@ -5,7 +5,7 @@ He is the one who took the decision to release her to the stream.
 
 We do not have a lot of information about him
 
----
+***
 
 # Mother (Woman)
 Mother, also called Woman in the game, is the mother of the main character, Aquarius.
@@ -13,7 +13,7 @@ She is the wife of Father (Man)
 
 We do not have a lot of information about her
 
----
+***
 
 # Aquarius (Girl)
 Aquarius, also called Girl, is the main protagonist of the game.
@@ -25,4 +25,4 @@ She will eventually fall in love with the Fisherman who captured her and be rele
 
 Once the curse reveals and the Flood begins, scientists will find out that sacrificing her is the only way to release Earth from the curse of Aquarius, and that it will restore normal conditions on the planet.
 
----
+***
