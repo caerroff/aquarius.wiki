@@ -1,0 +1,1 @@
+Here will be some very useful information about the places found in the game
